@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f4f4">
+  <title>Full-Screen Navigation Menu UI Upgrade</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <h1>FULL-SCREEN NAVIGATION<br>MENU UI UPGRADE</h1>
+      <p>HTML | CSS | JS</p>
+    </header>
+
+    <section class="example">
+      <h2>BASIC FULL-SCREEN NAVIGATION</h2>
+      <div class="basic-demo">
+        <button class="close-icon" id="basicClose" aria-label="Close basic navigation">×</button>
+        <button class="basic-trigger" id="basicOpen" aria-label="Open basic navigation">☰</button>
+        <nav class="basic-links" id="basicLinks" aria-label="Basic navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="example premium-example">
+      <h2>PREMIUM FULL-SCREEN NAVIGATION</h2>
+      <div class="premium-demo" id="premiumWrapper">
+        <div class="drawer drawer-left"></div>
+        <div class="drawer drawer-right"></div>
+        <button class="premium-hamburger" id="premiumMenuBtn" aria-label="Open premium navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <button class="premium-close" id="premiumCloseBtn" aria-label="Close premium navigation">×</button>
+        <nav class="premium-links" aria-label="Premium navigation">
+          <div class="premium-link-wrap"><a class="premium-link-item" href="#home">Home</a></div>
+          <div class="premium-link-wrap"><a class="premium-link-item" href="#about">About</a></div>
+          <div class="premium-link-wrap"><a class="premium-link-item" href="#services">Services</a></div>
+          <div class="premium-link-wrap"><a class="premium-link-item" href="#portfolio">Portfolio</a></div>
+          <div class="premium-link-wrap"><a class="premium-link-item" href="#blog">Blog</a></div>
+          <div class="premium-link-wrap"><a class="premium-link-item" href="#contact">Contact</a></div>
+        </nav>
+      </div>
+    </section>
+
+    <section class="code-samples" aria-label="Code samples">
+      <article class="code-card">
+        <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>HTML</div>
+        <pre><code>&lt;div id="premiumWrapper"&gt;
+  &lt;div class="drawer drawer-left"&gt;&lt;/div&gt;
+  &lt;div class="drawer drawer-right"&gt;&lt;/div&gt;
+  &lt;button class="premium-hamburger"
+    id="premiumMenuBtn"&gt;☰&lt;/button&gt;
+  &lt;button class="premium-close"
+    id="premiumCloseBtn"&gt;×&lt;/button&gt;
+  &lt;nav class="premium-links"&gt;
+    &lt;div class="premium-link-wrap"&gt;
+      &lt;a href="#home" class="premium-link-item"&gt;
+        Home
+      &lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/nav&gt;
+&lt;/div&gt;</code></pre>
+      </article>
+      <article class="code-card">
+        <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>CSS</div>
+        <pre><code>.drawer-left {
+  background: linear-gradient(135deg,
+    #8ed8ff, #319ff0);
+}
+.drawer-right {
+  background: linear-gradient(135deg,
+    #319ff0, #1754d5);
+}
+.premium-links .premium-link-item {
+  padding: 14px 18px;
+  color: #173d76;
+  font-size: 24px;
+  font-weight: 600;
+}
+.premium-links .premium-link-item:hover {
+  background: #e0f6ff;
+  letter-spacing: 1px;
+}</code></pre>
+      </article>
+      <article class="code-card code-card-wide">
+        <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>JavaScript</div>
+        <pre><code>premiumMenuBtn.addEventListener("click", () =&gt; {
+  premiumWrapper.classList.add("menu-open");
+});
+premiumCloseBtn.addEventListener("click", () =&gt; {
+  premiumWrapper.classList.remove("menu-open");
+});</code></pre>
+      </article>
+    </section>
+    <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
